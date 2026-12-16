@@ -28,11 +28,22 @@ You don’t need to install a compiler. For the native renderer, exit the wallpa
 
 **Optional DLSS Super Resolution** runs on supported GPUs. The installer includes no NVIDIA DLLs. Open **Moonveil Cove DLSS Setup** from Start to review NVIDIA’s terms and choose whether to download the 276 MB package.
 
+## Landmarks along the route
+
+<a href="https://themightyikari.github.io/moonveil-cove/#reef/moonveil/4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/moonveil-4.webp"><img width="100%" src="docs/moonveil-motion.webp" alt="A slow turn around the torn sails and open stern of the Drowned Crescent"></picture></a>
+
+**01 · The Drowned Crescent**　Choose Moonveil, enter Swim and press **4**. Start at the stern, look through the broken hull and follow the mast up to the torn sail. [See the wreck from another angle](https://themightyikari.github.io/moonveil-cove/#reef/moonveil/5).
+
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/ruins/2"><img width="100%" src="docs/ruins-motion.webp" alt="The camera circles the submerged head of David."></a><br><strong>01 · The marble court</strong><br>Swim around an 1890 plaster cast of David. Regent, the lobster, has claimed the best shade under the fallen stone.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/24">Ruins · 0:24 ↗</a></td>
-<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/ember/4"><img width="100%" src="docs/ember-motion.webp" alt="An orange research sub rests beyond the glowing firelace fans."></a><br><strong>02 · The empty seat</strong><br>Look through the bow of the research sub. Beyond it, orange fans give way to violet chains of light.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/132">Ember Gate · 2:12 ↗</a></td>
-<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/abyss/4"><img width="100%" src="docs/abyss-motion.webp" alt="A school glides over the exposed ribs of the whale fall."></a><br><strong>03 · The whale fall</strong><br>Follow the jaw to the ribs. Look for tiny colonies on the bones, then turn back to see a brass clock keeping aquarium time.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/144">Abyss · 2:24 ↗</a></td>
+<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/ruins/2"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/ruins-2.webp"><img width="100%" src="docs/ruins-motion.webp" alt="The marble court in Ruins"></picture></a><br><strong>02 · The marble court</strong><br>Swim around the head of David, modeled from an 1890 plaster cast. Regent the lobster has claimed the shade below it.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/24">Ruins ↗</a></td>
+<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/kelp/2"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/kelp-2.webp"><img width="100%" src="docs/kelp-motion.webp" alt="The diving bell in Kelp"></picture></a><br><strong>03 · The diving bell</strong><br>Circle the amber porthole and look through the arch. The rusted wheelhouse on the far side belongs to a steam tug.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/48">Kelp ↗</a></td>
+<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/pacific/4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/pacific-4.webp"><img width="100%" src="docs/pacific-motion.webp" alt="The flying boat in Mid-Pacific"></picture></a><br><strong>04 · The flying boat</strong><br>Follow the broken yellow wing back to the engine. Try lining up the cockpit with the shaft of sunlight over the sand.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/72">Mid-Pacific ↗</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/lagoon/2"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/lagoon-2.webp"><img width="100%" src="docs/lagoon-motion.webp" alt="The empty chair in Lagoon"></picture></a><br><strong>05 · The empty chair</strong><br>Someone saved a seat with a straw hat. Poppy the crab has taken possession of the coconut and the surrounding beach.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/96">Lagoon ↗</a></td>
+<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/ember/4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/ember-4.webp"><img width="100%" src="docs/ember-motion.webp" alt="The research sub in Ember"></picture></a><br><strong>06 · The research sub</strong><br>Look through the sub’s bow. Beyond the orange fans, violet chains of light mark the descent toward the Abyss.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#film/120">Ember ↗</a></td>
+<td width="33%" valign="top"><a href="https://themightyikari.github.io/moonveil-cove/#reef/abyss/4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/abyss-4.webp"><img width="100%" src="docs/abyss-motion.webp" alt="The whale fall in Abyss"></picture></a><br><strong>07 · The whale fall</strong><br>Follow the jaw to the ribs. Look for tiny colonies on the bones, then turn back to see a brass clock keeping aquarium time.<br><br><a href="https://themightyikari.github.io/moonveil-cove/#reef/abyss/4">Abyss ↗</a></td>
 </tr>
 </table>
 
@@ -60,3 +71,4 @@ A separate simulation sampled 131,029 fish positions across 42 viewpoints. Every
 Cove grew out of [Moonveil Studio 1.0.6](https://github.com/themightyikari/moonveil/commit/d3b08b9), the desktop fork of [Ahmet Şahin’s PC Aquarium](https://github.com/ahmtsahin/pc-aquarium). The original process fish still respond to your computer while you swim.
 
 [Build Cove](cove/README.md) · [Installer scripts](tools/cove/) · [Diver’s guide](COVE.md) · [Project history](PROJECTS.md) · [Artwork and licenses](CREDITS.md)
+
