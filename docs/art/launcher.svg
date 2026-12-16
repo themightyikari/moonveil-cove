@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Moonveil Cove"><defs><clipPath id="curve"><rect x="3" y="3" width="94" height="94" rx="25"/></clipPath></defs><g clip-path="url(#curve)"><rect width="100" height="100" fill="url(#sky)"/><defs>
+<linearGradient id="sky" x1=".14" x2=".75" y2="1"><stop stop-color="#09537c"/><stop offset=".42" stop-color="#08273c"/><stop offset="1" stop-color="#074f66"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1" y2="1"><stop stop-color="#fbefc7"/><stop offset=".5" stop-color="#4ee0ea"/><stop offset="1" stop-color="#68fce6"/></linearGradient>
+<linearGradient id="arch" x2="0" y2="1"><stop stop-color="#fff0b7"/><stop offset=".62" stop-color="#61ffdf"/><stop offset="1" stop-color="#039aac"/></linearGradient></defs>
+<path d="M13 75V48C13 0 87 0 87 48V76H70V49C70 22 30 22 30 49V75Z" fill="url(#arch)"/>
+<path d="M29 16L40 34M71 16L60 34M43 9L46 33M57 9L54 33M10 46H32M68 46H90" stroke="#136072" stroke-width="2.7" fill="none"/>
+<path d="M10 48H33V54H10ZM67 48H90V54H67Z" fill="#d5ffee"/>
+<path d="M50 37Q52 49 61 50Q52 52 50 62Q48 52 39 50Q48 49 50 37Z" fill="#ffe19b"/>
+<path d="M-2 68Q20 58 45 67T102 65V103H-2Z" fill="#064262"/>
+<path d="M0 70Q23 59 47 69T100 65Q74 89 44 77T0 70Z" fill="#bafff1"/>
+<path d="M-4 83Q22 71 43 81T107 78V103H-3Z" fill="#0492b3"/><path d="M8 86Q24 74 47 85T96 85Q76 99 44 90T8 86Z" fill="#5bf0da"/></g><rect x="3" y="3" width="94" height="94" rx="25" fill="none" stroke="url(#edge)" stroke-width="2.6"/></svg>

@@ -1,18 +1,16 @@
-<p align="center"><a href="https://github.com/themightyikari/moonveil">Desktop aquarium ↗</a>　 ·　 <strong>3D wallpaper</strong>　 ·　 <a href="https://github.com/themightyikari/moonveil-shoals">Exploration game ↗</a></p>
-<h1 align="center">Moonveil Cove</h1>
-<p align="center"><strong>Follow your running programs through a hand-built 3D aquarium.</strong><br>
-Built by <a href="https://github.com/themightyikari">themightyikari</a> on <a href="https://github.com/ahmtsahin/pc-aquarium">Ahmet Şahin’s PC Aquarium</a>.</p>
+<p align="center"><a href="https://github.com/themightyikari/moonveil">Moonveil Studio ↗</a>　 ·　 <strong>Moonveil Cove</strong>　 ·　 <a href="https://github.com/themightyikari/moonveil-shoals">Moonveil Shoals ↗</a></p>
+<p align="center"><a href="https://themightyikari.github.io/moonveil-cove/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title.jpg"><img width="100%" src="docs/art/title.webp" alt="Moonveil Cove 1.1.2 · A turn past the torn sails of the Drowned Crescent."></picture></a></p>
+<p align="center"><a href="https://github.com/themightyikari/moonveil-cove/releases/download/v1.1.2/Moonveil-Cove-Setup-x64.exe"><img src="docs/art/windows.svg" width="222" alt="Download Cove"></a> &nbsp; <a href="https://themightyikari.github.io/moonveil-cove/#atlas"><img src="docs/art/browse.svg" width="222" alt="Visit 42 landmarks"></a> &nbsp; <a href="https://themightyikari.github.io/moonveil-cove/#tour"><img src="docs/art/watch.svg" width="222" alt="Watch the swim"></a></p>
+<p align="center">Follow your running programs through a hand-built 3D aquarium. Press Esc after a swim to keep the view behind your desktop icons.</p>
+<p align="center"><a href="https://github.com/themightyikari/moonveil-cove/releases/tag/v1.1.2">Cove 1.1.2 · Windows x64 · SHA-256</a>　 ·　 <a href="COVE.md">Diver’s guide</a></p>
 
-<p align="center"><strong><a href="https://github.com/themightyikari/moonveil-cove/releases/download/v1.1.2/Moonveil-Cove-Setup-x64.exe">↓ Download Moonveil Cove 1.1.2 for Windows x64</a></strong><br>
-<a href="https://github.com/themightyikari/moonveil-cove/releases/tag/v1.1.2">Release notes and SHA-256</a> · <a href="COVE.md">Setup and controls</a></p>
-
-<p align="center"><a href="https://themightyikari.github.io/moonveil-cove/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/abyss.webp"><img src="docs/seven.webp" width="100%" alt="A moving tour of Moonveil, the marble court, a kelp forest, a submerged plane, a tropical lagoon, Ember and a whale fall in the Abyss."></picture></a></p>
-
-<p align="center"><strong><a href="https://themightyikari.github.io/moonveil-cove/#tour">▶ Watch the 2:36 swim</a>　·　<a href="https://themightyikari.github.io/moonveil-cove/#atlas">Explore 42 places</a>　·　<a href="https://themightyikari.github.io/moonveil-cove/#night">Compare the light</a>　·　<a href="cove/">Cove source</a></strong></p>
+A 3D continuation of the [Moonveil desktop aquarium](https://github.com/themightyikari/moonveil), built on [Ahmet Şahin’s PC Aquarium](https://github.com/ahmtsahin/pc-aquarium).
 
 ## Swimming the route
 
 The route begins beside a shipwreck in Moonveil and descends to a whale skeleton in the Abyss. Each bend, landmark and crossing has a fixed position. Follow your process fish through the arch in the pearl garden, past the marble columns in Ruins and into the kelp forest. You can swim between all seven reefs in either direction.
+
+<p align="center"><a href="https://themightyikari.github.io/moonveil-cove/#tour"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/abyss.webp"><img width="100%" src="docs/seven.webp" alt="A moving preview of the seven connected reefs"></picture></a></p>
 
 [![The seven reef chapters start at 0:00, 0:24, 0:48, 1:12, 1:36, 2:00 and 2:24. Open the interactive route.](docs/route.svg)](https://themightyikari.github.io/moonveil-cove/#tour)
 
