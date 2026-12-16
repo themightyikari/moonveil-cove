@@ -12,7 +12,7 @@ Moonveil Cove DLSS Setup offers a separate, optional Super Resolution download.
 Moonveil Cove Guide opens this file.
 
 Try the Abyss button beside Home. Choose Swim, then press 4 to see the whale fall.
-See all 42 viewpoints and the film at https://themightyikari.github.io/moonveil/cove/
+See all 42 viewpoints and the film at https://themightyikari.github.io/moonveil-cove/
 
 Open Moonveil Cove.exe. The animated loading screen shows the current task. The bar advances as work finishes across all seven reefs. Click × to cancel or press Esc with the loading screen in focus.
 
@@ -180,7 +180,7 @@ https://open.smk.dk/en/artwork/image/KAS2232
 
 Keep the compiler folder beside Moonveil Cove.exe for faster DirectX 12 startup. It contains Microsoft DirectX Shader Compiler 1.9.2602.17 and the accompanying notices in LICENSE-LLVM.txt and LICENSE-MS.txt.
 
-The original aquarium retains its MIT notice in LICENSE.txt. The combined executable and optional setup helper are distributed under GPL-3.0-or-later. See LICENSE-streamline.txt, Dependencies.txt and THIRD-PARTY.md. The source archive is available with the installer at https://github.com/themightyikari/moonveil/releases/tag/v1.1.2
+The original aquarium retains its MIT notice in LICENSE.txt. The combined executable and optional setup helper are distributed under GPL-3.0-or-later. See LICENSE-streamline.txt, Dependencies.txt and THIRD-PARTY.md. The source archive is available with the installer at https://github.com/themightyikari/moonveil-cove/releases/tag/v1.1.2
 
 The country lookup converts DB-IP IP to Country Lite, December 2026, under Creative Commons Attribution 4.0.
 https://db-ip.com

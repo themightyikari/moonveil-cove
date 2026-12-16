@@ -1,12 +1,12 @@
 # Moonveil Cove · The diver’s field guide
 
-[Watch the seven-reef swim](https://themightyikari.github.io/moonveil/cove/) · [Crossing chart](#crossing-chart) · [Your PC in the water](#your-pc-in-the-water) · [Controls](#controls) · [Frame times](#frame-times) · [Back to Moonveil](README.md)
+[Watch the seven-reef swim](https://themightyikari.github.io/moonveil-cove/) · [Crossing chart](#crossing-chart) · [Your PC in the water](#your-pc-in-the-water) · [Controls](#controls) · [Frame times](#frame-times) · [Back to Cove](README.md)
 
 The best seat in this aquarium is a striped beach chair at the bottom of Tropical Lagoon. There’s a hat, a coconut and a small red crab who has been saving the seat for herself. Swim past her, turn left behind the outrigger and you can follow the sand all the way to a volcanic vent field.
 
-**[Download Moonveil Cove 1.1.2 for Windows x64](https://github.com/themightyikari/moonveil/releases/download/v1.1.2/Moonveil-Cove-Setup-x64.exe)** · [Release notes, SHA-256 and source](https://github.com/themightyikari/moonveil/releases/tag/v1.1.2)
+**[Download Moonveil Cove 1.1.2 for Windows x64](https://github.com/themightyikari/moonveil-cove/releases/download/v1.1.2/Moonveil-Cove-Setup-x64.exe)** · [Release notes, SHA-256 and source](https://github.com/themightyikari/moonveil-cove/releases/tag/v1.1.2)
 
-Swim between reefs, let the camera drift or keep a favorite view as your wallpaper. The fish still follow the fortunes of the programs on your PC. The [Studio 1.0.6 installer](START.md) contains the earlier desktop aquarium.
+Swim between reefs, let the camera drift or keep a favorite view as your wallpaper. The fish still follow the fortunes of the programs on your PC. The [Studio 1.0.6 installer](https://github.com/themightyikari/moonveil/blob/aquarium/START.md) contains the earlier desktop aquarium.
 
 ## Install on Windows
 
@@ -21,7 +21,7 @@ Swim between reefs, let the camera drift or keep a favorite view as your wallpap
 
 ## Startup
 
-[Watch the loading screen](https://themightyikari.github.io/moonveil/cove/loading.mp4) replay the timing from the window test.
+[Watch the loading screen](https://themightyikari.github.io/moonveil-cove/loading.mp4) replay the timing from the window test.
 
 In a window or as wallpaper, Cove shows an animated progress bar while it prepares the seven reefs. Each stage advances the bar when it finishes. The light keeps moving while a longer task runs. Click **×** to cancel, or press **Esc** with the loading screen in focus.
 
@@ -56,7 +56,7 @@ The numbers below match the top row of your keyboard. Each reef has six stops. *
 
 ### 01 · Moonveil
 
-![A lavender lobster stands beside a pearl in brass rings. Jellyfish float above violet sea fans.](docs/cove/moonveil.webp)
+![A lavender lobster stands beside a pearl in brass rings. Jellyfish float above violet sea fans.](docs/moonveil.webp)
 
 **1** Pearl Court · **2** Violet Garden · **3** Moon Arch · **4** The Wreck · **5** Far Side · **6** Nacre Garden
 
@@ -64,7 +64,7 @@ Lyra, a lavender squat lobster, guards the pearl inside the brass rings. For a l
 
 ### 02 · Ruins
 
-![David’s head rises above a turquoise mosaic. A blue lobster patrols beneath the broken lintel on the right.](docs/cove/ruins.webp)
+![David’s head rises above a turquoise mosaic. A blue lobster patrols beneath the broken lintel on the right.](docs/ruins.webp)
 
 **1** Threshold · **2** Marble Court · **3** Regent’s Step · **4** The Oar Bed · **5** Jade Passage · **6** High Steps
 
@@ -72,7 +72,7 @@ Start at the arch of *David’s* brow and follow the curls down into shadow. The
 
 ### 03 · Kelp
 
-![A brass diving bell glows beside a stone arch framing the sunken tug. Golden kelp rises on both sides.](docs/cove/kelp.webp)
+![A brass diving bell glows beside a stone arch framing the sunken tug. Golden kelp rises on both sides.](docs/kelp.webp)
 
 **1** Lantern Run · **2** Diving Bell · **3** Moss’s Pool · **4** Steam Tug · **5** Needle Arch · **6** Sun Canopy
 
@@ -80,7 +80,7 @@ At the edge of the pool, wait for a piece of seaweed to grow legs. That’s Moss
 
 ### 04 · Mid-Pacific
 
-![A silver flying boat rests on pale sand, with a broken yellow wingtip lying beside its exposed engine.](docs/cove/pacific.webp)
+![A silver flying boat rests on pale sand, with a broken yellow wingtip lying beside its exposed engine.](docs/pacific.webp)
 
 **1** Kelp Channel · **2** Weather Buoy · **3** Skipper’s Shelf · **4** Flying Boat · **5** Clam Garden · **6** Blue Drop
 
@@ -88,7 +88,7 @@ Three little wind cups sit on the buoy. Skipper, the spiny lobster on the opposi
 
 ### 05 · Tropical Lagoon
 
-![A spotted red crab faces a striped chair under a parasol. Beyond them, an outrigger sits beside a limestone arch.](docs/cove/lagoon.webp)
+![A spotted red crab faces a striped chair under a parasol. Beyond them, an outrigger sits beside a limestone arch.](docs/lagoon.webp)
 
 **1** Pacific Pass · **2** Beach Chair · **3** Poppy’s Pool · **4** Outrigger · **5** Sunburst Garden · **6** Tide Arch
 
@@ -96,7 +96,7 @@ Poppy, the spotted swimming crab, has paddles on her back legs. Look down from j
 
 ### 06 · Ember
 
-![A glowing stone lantern and orange fans light the volcanic floor. A red submarine rests in the distance.](docs/cove/ember.webp)
+![A glowing stone lantern and orange fans light the volcanic floor. A red submarine rests in the distance.](docs/ember.webp)
 
 **1** Lagoon Pass · **2** Stone Lantern · **3** Cinder’s Shelf · **4** Research Sub · **5** Firelace Garden · **6** Black Smokers
 
@@ -104,7 +104,7 @@ The little bells under the lantern roof mark the start of Cinder’s watch. The 
 
 ### 07 · Abyss
 
-![A blue clock with a brass rim and a pale yeti crab flank the path to a whale skeleton.](docs/cove/abyss.webp)
+![A blue clock with a brass rim and a pale yeti crab flank the path to a whale skeleton.](docs/abyss.webp)
 
 **1** Ember Gate · **2** Tide Clock · **3** Tuft’s Bank · **4** Whale Fall · **5** Midnight Choir · **6** Crystal Spires
 
@@ -144,14 +144,14 @@ Two runs of the same swim on one Windows PC, measured after warm-up on 14 Decemb
 | 1 | 29.69 | 30.31 | 60.00 | 58.25 | 55.89 | 18.42 ms |
 | 2 | 30.00 | 30.00 | 60.00 | 58.68 | 57.18 | 18.10 ms |
 
-The lows include generated frames. Each run measured 4,680 presentations, so the 0.1% figure covers only four frame intervals. The [156-second film](https://themightyikari.github.io/moonveil/cove/#tour) plays the route at half speed using the native renderer.
+The lows include generated frames. Each run measured 4,680 presentations, so the 0.1% figure covers only four frame intervals. The [156-second film](https://themightyikari.github.io/moonveil-cove/#tour) plays the route at half speed using the native renderer.
 
 **What ran during the test?** Cove uses its own depth and motion interpolation for dynamic frame generation. Ray tracing and interpolation depend on your GPU and driver. The test machine also had a local experimental provider for Vivid Pre. The installer includes neither the test machine’s personal settings nor its experimental graphics runtime. Check the activity indicators under **F4** to see what’s running on your machine.
 
-In a separate 21-minute simulation, all 131,029 sampled fish centres were in open water. Fins and tails can still brush scenery. At half population density, the whale fall feeding test brought five process fish close enough to inspect. Two caught a flake. [See every stop and feeding result](docs/cove/measurements.txt) or [replay the chart](https://themightyikari.github.io/moonveil/cove/#soundings).
+In a separate 21-minute simulation, all 131,029 sampled fish centres were in open water. Fins and tails can still brush scenery. At half population density, the whale fall feeding test brought five process fish close enough to inspect. Two caught a flake. [See every stop and feeding result](docs/measurements.txt) or [replay the chart](https://themightyikari.github.io/moonveil-cove/#soundings).
 
 ---
 
 Moonveil is [themightyikari’s](https://github.com/themightyikari) fork of [Ahmet Şahin’s PC Aquarium](https://github.com/ahmtsahin/pc-aquarium). The idea of letting live processes populate an aquarium began there. The head of *David* uses the public-domain scan of cast KAS2232 from Statens Museum for Kunst.
 
-[Return to the project](README.md) · [Explore the seven reefs](https://themightyikari.github.io/moonveil/cove/) · [Credits](CREDITS.md)
+[Return to the project](README.md) · [Explore the seven reefs](https://themightyikari.github.io/moonveil-cove/) · [Credits](CREDITS.md)
